@@ -1,0 +1,64 @@
+import { StyleSheet } from 'react-native';
+
+export const styles = StyleSheet.create({
+  darkBg: {
+    flex: 1,
+    backgroundColor: '#0F172A',
+  },
+  screenContainer: {
+    padding: 20,
+  },
+  card: {
+    backgroundColor: '#1E293B',
+    borderRadius: 16,
+    padding: 20,
+    marginBottom: 20,
+    borderWidth: 1,
+    borderColor: '#334155',
+  },
+  cardTitle: {
+    fontSize: 18,
+    fontWeight: '700',
+    color: '#F1F5F9',
+    marginBottom: 8,
+  },
+  cardDescription: {
+    fontSize: 13,
+    color: '#94A3B8',
+    lineHeight: 18,
+    marginBottom: 16,
+  },
+  button: {
+    backgroundColor: '#38BDF8',
+    borderRadius: 12,
+    paddingVertical: 14,
+    alignItems: 'center',
+    marginBottom: 12,
+  },
+  buttonSuccess: {
+    backgroundColor: '#10B981',
+  },
+  buttonText: {
+    color: '#0F172A',
+    fontSize: 16,
+    fontWeight: '700',
+  },
+  terminalContainer: {
+    backgroundColor: '#020617',
+    borderRadius: 10,
+    padding: 12,
+    marginTop: 6,
+  },
+  terminalText: {
+    color: '#64748B',
+    fontSize: 12,
+    fontFamily: 'CourierNewPS-BoldMT',
+    marginBottom: 4,
+  },
+  terminalOutput: {
+    color: '#38BDF8',
+    fontSize: 14,
+    fontWeight: '500',
+    fontFamily: 'Courier',
+  },
+});
