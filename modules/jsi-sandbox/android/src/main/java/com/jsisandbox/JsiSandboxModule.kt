@@ -5,8 +5,8 @@ import com.facebook.react.bridge.ReactApplicationContext
 class JsiSandboxModule(reactContext: ReactApplicationContext) :
   NativeJsiSandboxSpec(reactContext) {
 
-  override fun multiply(a: Double, b: Double): Double {
-    return a * b
+  override fun installSandbox(): Boolean {
+    return true
   }
 
   companion object {
