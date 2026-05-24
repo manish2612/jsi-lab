@@ -5,8 +5,13 @@
  * @format
  */
 
-import { NewAppScreen } from '@react-native/new-app-screen';
-import { StatusBar, StyleSheet, useColorScheme, View } from 'react-native';
+import {
+  StatusBar,
+  StyleSheet,
+  Text,
+  useColorScheme,
+  View,
+} from 'react-native';
 import {
   SafeAreaProvider,
   useSafeAreaInsets,
@@ -25,21 +30,22 @@ function App() {
 
 function AppContent() {
   const safeAreaInsets = useSafeAreaInsets();
-
+  const styles = getStyles(safeAreaInsets);
   return (
     <View style={styles.container}>
-      <NewAppScreen
-        templateFileName="App.tsx"
-        safeAreaInsets={safeAreaInsets}
-      />
+      <Text>JSI</Text>
     </View>
   );
 }
 
-const styles = StyleSheet.create({
-  container: {
-    flex: 1,
-  },
-});
+const getStyles = safeAreaInsets =>
+  StyleSheet.create({
+    container: {
+      flex: 1,
+      paddingTop: safeAreaInsets?.top || 32,
+      paddingBottom: safeAreaInsets?.bottom || 32,
+      paddingHorizontal: 16,
+    },
+  });
 
 export default App;

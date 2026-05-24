@@ -1,0 +1,25 @@
+{
+  "name": "react-native-jsi-sandbox",
+  "version": "0.0.0",
+  "description": "Learning JSI",
+  "main": "src/index",
+  "codegenConfig": {
+    "name": "JsiSandboxSpec",
+    "type": "modules",
+    "jsSrcsDir": "src"
+  },
+  "author": "Manish Mahajan <manish.2612@hotmail.com> (https://github.com/manish2612)",
+  "license": "UNLICENSED",
+  "homepage": "https://github.com/manish2612/react-native-jsi-sandbox#readme",
+  "create-react-native-library": {
+    "type": "turbo-module",
+    "languages": "kotlin-objc",
+    "tools": [
+      "eslint",
+      "jest",
+      "lefthook",
+      "release-it"
+    ],
+    "version": "0.62.0"
+  }
+}
