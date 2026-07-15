@@ -7,6 +7,7 @@ import { createNativeStackNavigator } from '@react-navigation/native-stack';
 import HomeScreen from './src/screens/HomeScreen/HomeScreen';
 import Module1Screen from './src/screens/Module1Screen/Module1Screen';
 import Module2Screen from './src/screens/Module2Screen/Module2Screen';
+import Module3Screen from './src/screens/Module3Screen/Module3Screen';
 
 // Navigation Stack initialization
 const Stack = createNativeStackNavigator();
@@ -42,6 +43,11 @@ export default function App() {
           name="Module2" 
           component={Module2Screen} 
           options={{ title: 'Module 2: Primitives' }}
+        />
+        <Stack.Screen 
+          name="Module3" 
+          component={Module3Screen} 
+          options={{ title: 'Module 3: Complex Types' }}
         />
       </Stack.Navigator>
     </NavigationContainer>
